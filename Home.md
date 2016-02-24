@@ -4,4 +4,4 @@ Jenkins Tray is a "tray" (notification area") alert app for Windows that can mon
 
 It is a fork from the Hudson Tray Tracker.
 
-[Releases](https://github.com/zionyx/jenkins-tray/releases/tag/v1.0.4.1)
+[Releases](https://github.com/zionyx/jenkins-tray/releases)
